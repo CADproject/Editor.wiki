@@ -1,1 +1,6 @@
-Welcome to the Editor wiki!
+* [Репозиторий]()
+* Issues
+* Projects
+* Рабочий процесс
+* Общее
+
