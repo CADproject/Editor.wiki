@@ -1,6 +1,6 @@
-* [Репозиторий]()
-* Issues
-* Projects
-* Рабочий процесс
-* Общее
+* [Repository]()
+* [Issues]()
+* [Projects]()
+* [Workflow]()
+* [General]()
 
